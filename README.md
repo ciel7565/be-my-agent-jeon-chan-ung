@@ -13,13 +13,11 @@
 - 프로젝트 이름: 제국 — 개인 AI 에이전트
 - 한 줄 설명: 말만 하면, 일이 됩니다 — 메일 확인부터 일정 정리, 공모전 제출까지 알아서 챙겨주는 개인 AI 에이전트
 
-### Claude Academy 배지 (3개)
+### Claude Academy 배지 (3개, Jeon chan ung, 2026-12-10 발급)
 
-- Introduction to evals
-- Claude Code in action
-- Introduction to Claude Tag
-
-> 배지 공유 링크는 Claude Academy 프로필에서 직접 복사해서 제출물에 넣어야 합니다. 이 저장소에는 배지 링크가 없습니다. 메일에 있는 링크는 추적용 래퍼라서 제출용으로 쓰지 않습니다.
+- Introduction to evals: https://academy.claude.com/badges/98a0bc7d-a93c-414b-97d8-8e87b82f520c
+- Claude Code in action: https://academy.claude.com/badges/a1e21edd-7c12-47fc-b3d3-958e0d208db7
+- Introduction to Claude Tag: https://academy.claude.com/badges/3b3c99f5-5101-4c91-bd4a-4dfbdc3954bc
 
 > **데모 버전입니다.** 이 저장소의 데모는 오프라인 샘플 데이터만 사용합니다.
 > 실제 Gmail·캘린더와 연결되지 않았습니다.
@@ -69,7 +67,7 @@ SECURITY.md    # 보안 방침
 
 - [x] GitHub Pages로 배포하고 배포 URL 확보하기 — https://ciel7565.github.io/be-my-agent-jeon-chan-ung/
 - [ ] 실제 Gmail / Google Calendar를 OAuth로 연결하기 (이 데모에는 연결 코드가 없습니다)
-- [ ] Claude Academy 배지 3개 공유 링크를 제출물에 넣기 (Claude Academy 프로필에서 직접 복사해서 넣어야 합니다)
+- [x] Claude Academy 배지 3개 공유 링크를 제출물에 넣기 — SUBMISSION.md 및 위 배지 목록 참조
 - [ ] AIFactory에서 최종 제출 버튼을 직접 누르고 완료 화면 캡처하기
 - [ ] 제출 완료 여부를 AIFactory 제출 목록에서 직접 확인하기
 
