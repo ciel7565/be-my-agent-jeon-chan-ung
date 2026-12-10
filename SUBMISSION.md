@@ -1,7 +1,6 @@
 # Be My Agent 공모전 제출용 텍스트 (AIFactory에 복사-붙여넣기)
 
 > 아래 내용을 AIFactory 제출 양식에 그대로 복사해서 넣으세요.
-> [ ] 로 표시된 부분은 본인이 직접 채워야 합니다.
 
 ## 프로젝트 이름
 
@@ -26,13 +25,9 @@ API 키나 개인정보를 사용하지 않습니다.
 
 ## Claude Academy 배지 (3개)
 
-- Introduction to evals
-- Claude Code in action
-- Introduction to Claude Tag
-
-[ ] 배지 공유 링크 1: (Claude Academy 프로필에서 복사해서 여기에 붙여넣기)
-[ ] 배지 공유 링크 2: (Claude Academy 프로필에서 복사해서 여기에 붙여넣기)
-[ ] 배지 공유 링크 3: (Claude Academy 프로필에서 복사해서 여기에 붙여넣기)
+- Introduction to evals: https://academy.claude.com/badges/98a0bc7d-a93c-414b-97d8-8e87b82f520c
+- Claude Code in action: https://academy.claude.com/badges/a1e21edd-7c12-47fc-b3d3-958e0d208db7
+- Introduction to Claude Tag: https://academy.claude.com/badges/3b3c99f5-5101-4c91-bd4a-4dfbdc3954bc
 
 ## 데모가 하는 일
 
@@ -48,7 +43,6 @@ API 키나 개인정보를 사용하지 않습니다.
 
 ## 본인이 직접 해야 할 일 (제출 전 체크리스트)
 
-- [ ] Claude Academy 프로필에서 배지 3개의 공유 링크를 복사해 위 빈칸에 붙여넣기
 - [ ] AIFactory에서 최종 제출 버튼 직접 누르기
 - [ ] 완료 화면 캡처하고 제출 목록에서 제출 완료 확인하기
 - 마감: 2026-12-12 (토) 15:00 KST
