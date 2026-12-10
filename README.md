@@ -1,12 +1,28 @@
 # 제국 — 개인 AI 에이전트 (Be My Agent 공모전 데모)
 
-> **데모 버전입니다.** 이 저장소의 데모는 오프라인 샘플 데이터만 사용합니다.
-> 실제 Gmail·캘린더와 연결되지 않았고, 배포 URL·배지 링크·제출 완료 주장은 없습니다.
+## 라이브 데모
+
+- **데모:** https://ciel7565.github.io/be-my-agent-jeon-chan-ung/
+- **저장소:** https://github.com/ciel7565/be-my-agent-jeon-chan-ung
+
+## 제출 정보
 
 - 제출자: Jeon chan ung
 - 공모전: 2026 비 마이 에이전트 (Be My Agent)
 - 마감: 2026-12-12 (토) 15:00 KST
-- 저장소: https://github.com/ciel7565/be-my-agent-jeon-chan-ung (Private)
+- 프로젝트 이름: 제국 — 개인 AI 에이전트
+- 한 줄 설명: 말만 하면, 일이 됩니다 — 메일 확인부터 일정 정리, 공모전 제출까지 알아서 챙겨주는 개인 AI 에이전트
+
+### Claude Academy 배지 (3개)
+
+- Introduction to evals
+- Claude Code in action
+- Introduction to Claude Tag
+
+> 배지 공유 링크는 Claude Academy 프로필에서 직접 복사해서 제출물에 넣어야 합니다. 이 저장소에는 배지 링크가 없습니다. 메일에 있는 링크는 추적용 래퍼라서 제출용으로 쓰지 않습니다.
+
+> **데모 버전입니다.** 이 저장소의 데모는 오프라인 샘플 데이터만 사용합니다.
+> 실제 Gmail·캘린더와 연결되지 않았습니다.
 
 ## 이 에이전트는 무엇을 하나요?
 
@@ -22,7 +38,7 @@
 별도 설치가 필요 없습니다.
 
 1. 이 저장소를 내려받습니다.
-2. `index.html` 파일을 브라우저로 엽니다.
+2. `index.html` 파일을 브라우저로 엽니다. (또는 위 라이브 데모 링크를 엽니다.)
 3. 끝입니다. 인터넷 연결 없이도 데모 화면이 동작합니다.
 
 ## 데모 데이터 경고
@@ -34,11 +50,12 @@
 ## 구조
 
 ```
-index.html    # 데모 화면 (단일 페이지)
-app.js        # 데모 로직: 샘플 데이터, 규칙 기반 분류 (외부 호출 없음)
-README.md     # 이 문서
-SECURITY.md   # 보안 방침
-.gitignore    # Node 템플릿 (.env 등 무시)
+index.html     # 데모 화면 (단일 페이지)
+app.js         # 데모 로직: 샘플 데이터, 규칙 기반 분류 (외부 호출 없음)
+README.md      # 이 문서
+SUBMISSION.md  # AIFactory 제출용 복사-붙여넣기 텍스트
+SECURITY.md    # 보안 방침
+.gitignore     # Node 템플릿 (.env 등 무시)
 ```
 
 ## 보안
@@ -50,10 +67,10 @@ SECURITY.md   # 보안 방침
 
 ## TODO (실제 서비스로 만들려면 — 사용자가 직접 해야 합니다)
 
+- [x] GitHub Pages로 배포하고 배포 URL 확보하기 — https://ciel7565.github.io/be-my-agent-jeon-chan-ung/
 - [ ] 실제 Gmail / Google Calendar를 OAuth로 연결하기 (이 데모에는 연결 코드가 없습니다)
-- [ ] Vercel 등에 배포하고 배포 URL 확보하기
-- [ ] Claude Academy 배지 3개 공유 링크를 제출물에 넣기 (링크를 직접 복사해서 넣어야 합니다)
+- [ ] Claude Academy 배지 3개 공유 링크를 제출물에 넣기 (Claude Academy 프로필에서 직접 복사해서 넣어야 합니다)
 - [ ] AIFactory에서 최종 제출 버튼을 직접 누르고 완료 화면 캡처하기
 - [ ] 제출 완료 여부를 AIFactory 제출 목록에서 직접 확인하기
 
-**주의:** AIFactory 제출·로그인·배포는 이 저장소나 에이전트가 대신할 수 없습니다. 최종 제출은 본인이 직접 해야 합니다.
+**주의:** AIFactory 제출·로그인은 이 저장소나 에이전트가 대신할 수 없습니다. 최종 제출은 본인이 직접 해야 합니다.
