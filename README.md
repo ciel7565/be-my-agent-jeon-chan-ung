@@ -1,6 +1,6 @@
 # 제국 — 개인 AI 에이전트 (Be My Agent 공모전 데모)
 
-> **Now available as a paid skill:** [Inbox Day Brief on Agensi](https://www.agensi.io/skills/inbox-day-brief-email-triage-deadline-brief-for-agent-2b3ecd86) — the production version of this demo. Your own agent runs it against your connected mail and calendar: email triage, deadline priorities, and a 2-minute morning brief. $5 one-time.
+> **Now available as a paid skill:** [Inbox Day Brief on Agensi](https://www.agensi.io/skills/inbox-day-brief-email-triage-deadline-brief-for-agent) — the production version of this demo. Your own agent runs it against your connected mail and calendar: email triage, deadline priorities, and a 2-minute morning brief. $5 one-time.
 
 ## 라이브 데모
 
